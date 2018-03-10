@@ -20,6 +20,8 @@ Al pulsar sobre la caja donde se muestra la foto de perfil con nuestro nombre y 
 ### Ayuda:
 Al pulsar en "**_Ayuda_**" se abre una ventana donde se despliega un menú de pestañas con la preguntas más frecuentes a modo de  **tutorial** de uso
 
+![](https://github.com/DafepaSoftware/ProyectoLaEscalera/blob/master/app/src/main/res/drawable/ayuda.png)
+
 ### Sobre nosotros:
 En este apartado puedes leer una pequeña descripción del propósito de la aplicación junto con los datos de los desarrolladores.
 
