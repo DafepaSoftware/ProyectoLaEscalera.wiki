@@ -4,6 +4,8 @@ En esta pantalla podremos alternar entre dos columnas, "**_Busco_**" y "**_Ofrez
 Si pulsas en una petición o publicación la app te llevara a una pantalla en la que se muestra más **detalladamente** la información.
 Junto con estas dos columnas de eventos hay un **_botón flotante_** abajo a la derecha, el cual sirve para crear una nueva petición o publicación.
 
+![](https://github.com/DafepaSoftware/ProyectoLaEscalera/blob/master/app/src/main/res/drawable/editarusuario.png)
+
 ## Menú principal
 
 Al deslizar el dedo hacia la derecha, se despliega un menú con varias opciones:
