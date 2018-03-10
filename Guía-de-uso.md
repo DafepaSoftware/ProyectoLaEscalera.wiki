@@ -7,16 +7,16 @@ Junto con estas dos columnas de eventos hay un **_botón flotante_** abajo a la 
 ## Menú principal
 
 Al deslizar el dedo hacia la derecha, se despliega un menú con varias opciones:
-### *Nuevo Evento: 
+### Nuevo Evento: 
 Pulsa para crear una nueva petición o publicación. Al pulsarlo te llevará a una pantalla de creación de eventos en la que tendrás que elegir entre "**_Busco ayuda_**" y "**_Ofrezco ayuda_**", rellenar una pequeña _**cabecera**_ para el evento, y a continuación añadir una **_descripción_** más detallada. También deberás añadir tu **_número de teléfono_** y **_código postal_** para que se puedan poner en contacto contigo. Por último, escoge una **_foto_** que represente significativamente la petición u ofrecimiento y pulsa en "**_Crear_**".
 
-### *Usuario:
+### Usuario:
 Al pulsar sobre la caja donde se muestra la foto de perfil con nuestro nombre y correo, se abrirá una pantalla donde podremos ver más detalladamente nuestra **__información de usuario__**, así como **_editar_** nuestros datos tales como la **_foto de perfil_**, **_nombre_** de usuario, **_correo_** electrónico... pulsa en "**_Guardar cambios_**" para guardar los cambios. 
 
 ### Ayuda:
 Al pulsar en "**_Ayuda_**" se abre una ventana donde se despliega un menú de pestañas con la preguntas más frecuentes a modo de  **tutorial** de uso
 
-### *Sobre nosotros:
+### Sobre nosotros:
 En este apartado puedes leer una pequeña descripción del propósito de la aplicación junto con los datos de los desarrolladores.
 
 
