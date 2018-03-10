@@ -13,11 +13,13 @@ Pulsa para crear una nueva petición o publicación. Al pulsarlo te llevará a u
 ### *Usuario:
 Al pulsar sobre la caja donde se muestra la foto de perfil con nuestro nombre y correo, se abrirá una pantalla donde podremos ver más detalladamente nuestra **__información de usuario__**, así como **_editar_** nuestros datos tales como la **_foto de perfil_**, **_nombre_** de usuario, **_correo_** electrónico... pulsa en "**_Guardar cambios_**" para guardar los cambios. 
 
-### *Ayuda:
+### Ayuda:
 Al pulsar en "**_Ayuda_**" se abre una ventana donde se despliega un menú de pestañas con la preguntas más frecuentes a modo de  **tutorial** de uso
 
 ### *Sobre nosotros:
 En este apartado puedes leer una pequeña descripción del propósito de la aplicación junto con los datos de los desarrolladores.
 
-### *Desconectar:
+
+****
+### Desconectar:
 Pulsa en "**_Desconectar_**" para cerrar la sesión y volver a la pantalla de Login.
