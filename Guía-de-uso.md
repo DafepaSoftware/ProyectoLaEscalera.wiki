@@ -4,7 +4,6 @@ En esta pantalla podremos alternar entre dos columnas, "**_Busco_**" y "**_Ofrez
 Si pulsas en una petición o publicación la app te llevara a una pantalla en la que se muestra más **detalladamente** la información.
 Junto con estas dos columnas de eventos hay un **_botón flotante_** abajo a la derecha, el cual sirve para crear una nueva petición o publicación.
 
-![](https://github.com/DafepaSoftware/ProyectoLaEscalera/blob/master/app/src/main/res/drawable/editarusuario.png)
 
 ## Menú principal
 
@@ -15,11 +14,16 @@ Pulsa para crear una nueva petición o publicación. Al pulsarlo te llevará a u
 ### Usuario:
 Al pulsar sobre la caja donde se muestra la foto de perfil con nuestro nombre y correo, se abrirá una pantalla donde podremos ver más detalladamente nuestra **__información de usuario__**, así como **_editar_** nuestros datos tales como la **_foto de perfil_**, **_nombre_** de usuario, **_correo_** electrónico... pulsa en "**_Guardar cambios_**" para guardar los cambios. 
 
+![](https://github.com/DafepaSoftware/ProyectoLaEscalera/blob/master/app/src/main/res/drawable/editarusuario.png)
+
+
 ### Ayuda:
 Al pulsar en "**_Ayuda_**" se abre una ventana donde se despliega un menú de pestañas con la preguntas más frecuentes a modo de  **tutorial** de uso
 
 ### Sobre nosotros:
 En este apartado puedes leer una pequeña descripción del propósito de la aplicación junto con los datos de los desarrolladores.
+
+![](https://github.com/DafepaSoftware/ProyectoLaEscalera/blob/master/app/src/main/res/drawable/pantallanosotros.png)
 
 
 ****
